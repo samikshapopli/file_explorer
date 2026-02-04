@@ -1,0 +1,292 @@
+/* WINDOW HEADER */
+.window-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  background: #0f0f0f;
+}
+
+.title-area {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.window-controls i {
+  margin-left: 12px;
+  cursor: pointer;
+}
+
+.window-controls .close:hover {
+  color: red;
+}
+
+/* MENU BAR */
+.menu-bar {
+  display: flex;
+  gap: 20px;
+  padding: 6px 12px;
+  background: #1b1b1b;
+  font-size: 13px;
+}
+
+/* TOOLBAR */
+.toolbar {
+  padding: 8px 12px;
+  background: #252525;
+}
+
+.tool-icons i {
+  margin-right: 15px;
+  cursor: pointer;
+}
+
+/* NAV BAR */
+.nav-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+  background: #2b2b2b;
+  flex-wrap: wrap;
+}
+
+.nav-buttons i {
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+/* ADDRESS BAR */
+.address-bar {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  background: #1e1e1e;
+  padding: 6px;
+  border-radius: 4px;
+  gap: 6px;
+}
+
+.address-bar input {
+  background: transparent;
+  border: none;
+  color: white;
+  width: 100%;
+  outline: none;
+}
+
+/* SEARCH BAR */
+.search-bar {
+  display: flex;
+  align-items: center;
+  background: #1e1e1e;
+  padding: 6px;
+  border-radius: 4px;
+  gap: 6px;
+}
+
+.search-bar input {
+  background: transparent;
+  border: none;
+  color: white;
+  outline: none;
+}
+
+/* CONTENT */
+.content {
+  flex: 1;
+  width: 100%;
+  display: block; /* 🔥 IMPORTANT */
+  padding: 20px;
+  overflow-y: auto;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .search-bar {
+    width: 100%;
+  }
+}
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial;
+  background: #1e1e1e;
+  color: #ddd;
+}
+
+.app {
+  display: flex;
+  height: calc(100vh - 160px); /* 🔥 headers ki height minus */
+  width: 100%;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 250px;
+  background: #1b1b1b;
+  overflow-y: auto;
+  position: sticky;
+  top: 0;
+}
+
+/* SECTION */
+.section {
+  margin-bottom: 10px;
+}
+
+/* HEADER (DROPDOWN TITLE) */
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 15px;
+  font-size: 13px;
+  cursor: pointer;
+  color: #bbb;
+}
+
+.section-header:hover {
+  background: #2a2a2a;
+}
+
+/* CONTENT */
+.section-content {
+  padding-left: 10px;
+  display: block;
+}
+
+/* NAV ITEM */
+.nav-item {
+  padding: 6px 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.nav-item:hover {
+  background: #2a2a2a;
+}
+
+.nav-item.active {
+  background: #333;
+}
+
+/* MAIN CONTENT */
+.main-content {
+  flex: 1;
+  padding: 20px;
+  background: #1e1e1e;
+}
+/* YELLOW FOLDER ICONS (Windows style) */
+.folder-icon {
+  color: #f5c542; /* Windows yellow */
+}
+
+/* BLUE OTHER ICONS */
+.other-icon {
+  color: #4aa3ff; /* Windows blue */
+}
+
+.folder-grid {
+  display: grid !important; /* 🔥 FORCE */
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 20px;
+  width: 100%;
+}
+
+.folder {
+  width: 140px;
+  padding: 10px 5px;
+  text-align: center;
+  cursor: pointer;
+  border-radius: 6px;
+  display: block;
+}
+
+.folder:hover {
+  background: #2a2a2a;
+}
+
+.folder i {
+  font-size: 48px;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.folder .name {
+  font-size: 13px;
+  word-break: break-word;
+}
+
+.drive-grid {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.drive {
+  width: 220px;
+}
+
+.drive-bar {
+  height: 8px;
+  background: #444;
+  border-radius: 5px;
+  overflow: hidden;
+  margin: 5px 0;
+}
+
+.drive-bar span {
+  display: block;
+  height: 100%;
+  background: #4aa3ff;
+}
+
+.item-actions {
+  margin-top: 6px;
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.item-actions button {
+  font-size: 11px;
+  padding: 3px 6px;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  background: #333;
+  color: #fff;
+}
+
+.item-actions button:hover {
+  background: #0078d7;
+}
+/* APP BASE */
+.app {
+  display: flex;
+  width: 100%;
+  height: calc(100vh - 160px);
+  transition: all 0.3s ease;
+}
+
+/* MINIMIZED */
+.app.minimized {
+  height: 0;
+  overflow: hidden;
+  padding: 0;
+}
+
+/* MAXIMIZED */
+.app.maximized {
+  height: calc(100vh - 80px);
+}

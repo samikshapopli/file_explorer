@@ -1,0 +1,175 @@
+PROJECT NAME
+Web File Explorer (Windows-Like)
+
+
+PROJECT DESCRIPTION
+
+This project is a web-based File Explorer that works like the Windows File Explorer.
+It is built using Core PHP, JavaScript, HTML, and CSS.
+The project allows users to create, open, upload, rename, delete, and search files and folders inside a server directory without reloading the page.
+
+All file and folder operations are performed on a real server folder named “storage”.
+
+
+OBJECTIVE
+
+The main objective of this project is to understand how real file systems work using PHP file handling and how to build a dynamic single-page application using JavaScript and AJAX.
+
+
+FEATURES
+
+This PC (Root View)
+Shows all files and folders present inside the “storage” directory.
+
+Folder Navigation
+Allows opening folders and sub-folders at unlimited depth.
+
+Create Folder
+Users can create new folders inside any directory.
+
+Create File
+Users can create new empty files inside any directory.
+
+Upload Files and Images
+Users can upload files and images into the selected folder.
+
+Rename File or Folder
+Files and folders can be renamed dynamically.
+
+Delete File or Folder
+Files and folders can be deleted with confirmation.
+
+File Opening and Preview
+Text files, images, and PDFs can be opened or previewed in the browser.
+
+Search Functionality
+Searches files and folders inside the currently opened directory.
+
+Back Navigation
+Moves to the parent directory of the current folder.
+
+Forward Navigation
+Restores the last visited folder after using the back button.
+
+Address Bar
+Displays the current path in logical format (This PC > Folder > Subfolder).
+
+Sidebar with Dropdown
+Quick Access and This PC sections with expandable and collapsible menus.
+
+Grid Layout
+Files and folders are displayed side by side like Windows Explorer.
+
+Minimize, Maximize, Close Buttons
+Simulates window behavior using CSS and JavaScript.
+
+No Page Reload
+All operations are performed using AJAX for smooth navigation.
+
+
+
+TECHNOLOGIES USED
+
+Frontend
+HTML
+CSS (Flexbox and Grid)
+JavaScript (Vanilla JS)
+Font Awesome Icons
+
+Backend
+PHP (Core PHP, File Handling)
+
+Communication
+AJAX using Fetch API
+
+
+
+PROJECT FOLDER STRUCTURE
+
+index.php - Main UI layout
+content.php - Loads files and folders dynamically
+create_folder.php - Creates new folders
+create_file.php - Creates new files
+upload.php - Uploads files and images
+rename.php - Renames files and folders
+delete.php - Deletes files and folders
+open_file.php - Opens and previews files securely
+
+assets/
+style.css - Complete UI styling
+script.js - JavaScript logic
+
+storage/
+Root directory where all files and folders are stored
+
+
+
+
+WORKING FLOW
+
+User opens the project in the browser.
+
+The main interface loads from index.php.
+
+JavaScript automatically opens “This PC”.
+
+AJAX request is sent to content.php.
+
+content.php reads the storage directory and returns HTML.
+
+Files and folders are displayed in the main content area.
+
+User actions trigger JavaScript functions.
+
+JavaScript communicates with PHP files using AJAX.
+
+PHP performs file operations and returns updated content.
+
+The UI updates without reloading the page.
+
+
+
+SECURITY MEASURES
+
+All file operations are restricted to the “storage” directory.
+Directory traversal is prevented using realpath validation.
+Only valid files inside the storage folder can be accessed or opened.
+
+
+
+
+HOW TO RUN THE PROJECT
+
+Install XAMPP or WAMP server.
+
+Copy the project folder into the htdocs directory.
+
+Start Apache server.
+
+Open browser and visit:
+http://localhost/file-explorer/
+
+Ensure the storage folder has write permission.
+
+
+
+LEARNING OUTCOMES
+
+Understanding of PHP file handling.
+Use of AJAX for dynamic content loading.
+Implementation of single-page application behavior.
+Handling real filesystem operations securely.
+Frontend and backend integration.
+
+
+
+AUTHOR
+
+Samiksha Popli
+
+
+
+PROJECT PURPOSE
+
+This project is created for learning and educational purposes.
+
