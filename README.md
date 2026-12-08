@@ -79,37 +79,8 @@ Storage:
 
 Files and folders are stored inside the project's `storage` directory.
 
- 5. Project Structure
-file_explorer-main/
-│
-├── assets/
-│   ├── script.js
-│   └── style.css
-│
-├── documentation/
-│   └── file.txt
-│
-├── storage/
-│   ├── desktop/
-│   ├── documents/
-│   ├── downloads/
-│   ├── music/
-│   ├── object/
-│   ├── pictures/
-│   ├── videos/
-│   └── [user-created files and folders]
-│
-├── index.php
-├── content.php
-├── fetch.php
-├── create_file.php
-├── create_folder.php
-├── upload.php
-├── rename.php
-└── delete.php
 
-
- 6. Installation and Setup
+ 5. Installation and Setup
 
 Follow these steps to run the project locally.
 
@@ -154,7 +125,7 @@ Step 5: Storage Permissions
 Ensure the `storage` directory is writable by the PHP/Apache process so that file and folder operations can work.
 
 
-7. Database Requirements
+6. Database Requirements
 
 This project does not require a MySQL database.
 
@@ -172,7 +143,7 @@ It uses PHP filesystem functions such as:
 These functions are used to interact with directories and files stored on the server.
 
 
-8. Screenshots
+7. Screenshots
 
 Add actual screenshots of your running application in the `screenshots` directory.
 
@@ -198,7 +169,7 @@ Add actual screenshots of your running application in the `screenshots` director
 ![Search Functionality](screenshots/search-functionality.png)
 
 
- 9. Current Limitations
+ 8. Current Limitations
 
 - Search currently filters items in the opened directory rather than recursively searching all subdirectories.
 - Only empty directories can be deleted.
@@ -206,7 +177,7 @@ Add actual screenshots of your running application in the `screenshots` director
 - Minimize and maximize controls simulate window behavior within the application interface.
 - Authentication and user-level access control are not implemented.
 
- 10. Future Enhancements
+ 9. Future Enhancements
 
 The following improvements can be added in future versions:
 
@@ -224,7 +195,7 @@ The following improvements can be added in future versions:
 - Responsive UI improvements.
 
 
- 11. Learning Outcomes
+ 10. Learning Outcomes
 
 Through this project, I gained practical experience in:
 
@@ -238,7 +209,7 @@ Through this project, I gained practical experience in:
 - Building an interactive web-based application.
 
 
- 12. Author
+ 11. Author
 
 **Samiksha Popli**
 
